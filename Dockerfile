@@ -12,7 +12,7 @@ ENV DEBIAN_FRONTEND=noninteractive \
     UV_PYTHON_PREFERENCE=only-managed \
     UV_LINK_MODE=copy \
     UV_COMPILE_BYTECODE=1 \
-    HF_HOME=/runpod-volume/hf-home \
+    HF_HOME=/tmp/hf-home \
     PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 
 # git for the clone; gcc for Triton's runtime kernel compilation; ffmpeg libs for PyAV fallbacks
