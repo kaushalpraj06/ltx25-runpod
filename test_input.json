@@ -1,0 +1,10 @@
+{
+  "input": {
+    "prompt": "A golden retriever running through a sunny meadow, cinematic lighting, slow tracking shot, birdsong and distant wind",
+    "width": 1536,
+    "height": 1024,
+    "num_frames": 121,
+    "frame_rate": 24,
+    "seed": 42
+  }
+}
